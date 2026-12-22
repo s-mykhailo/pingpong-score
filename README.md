@@ -15,7 +15,7 @@
 https://script.google.com/macros/s/AKfycbxi_WfYMsZnjewkr4poOwbKzA-wHPOYvsJsv_5tIMrTE1eAMmiEYCIIjgtqFPGBhl9VOA/exec
 ```
 
-**Ліцензія:** GPL-3.0, див. [LICENSE](LICENSE).
+**Ліцензія:** All Rights Reserved. Усі права захищені: код не можна копіювати, змінювати чи поширювати без письмового дозволу. Версії до smtts-v1.4 включно лишаються під GPL-3.0-or-later. Див. [LICENSE](LICENSE).
 
 **Автор:** S-Mykhailo
 
@@ -34,7 +34,7 @@ A scoreboard app for table tennis with player statistics. PWA frontend + a Googl
 https://script.google.com/macros/s/AKfycbxi_WfYMsZnjewkr4poOwbKzA-wHPOYvsJsv_5tIMrTE1eAMmiEYCIIjgtqFPGBhl9VOA/exec
 ```
 
-**License:** GPL-3.0, see [LICENSE](LICENSE).
+**License:** All Rights Reserved. No copying, modification or redistribution without written permission. Versions up to smtts-v1.4 remain available under GPL-3.0-or-later. See [LICENSE](LICENSE).
 
 **Author:** S-Mykhailo
 
